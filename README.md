@@ -1,6 +1,5 @@
 # Bundle Builder (System Builder UI)
 
-A small React app that lets you build a security system step by step: pick cameras, a plan, sensors, and extras, see live pricing in the review panel, and save your selections for later.
 
 Built as a focused UI exercise (components + state + responsive layout) using **Vite**, **React**, **TypeScript**, **Tailwind CSS**, and **Zustand**.
 

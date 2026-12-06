@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+/* ---------- Gilroy (paid font: files live in /public/fonts) ---------- */
+/* All weights ship as .woff. */
+@font-face {
+  font-family: "Gilroy";
+  font-weight: 300;
+  font-display: swap;
+  src: url("/fonts/Gilroy-Light.woff") format("woff");
+}
+@font-face {
+  font-family: "Gilroy";
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/Gilroy-Regular.woff") format("woff");
+}
+@font-face {
+  font-family: "Gilroy";
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/Gilroy-RegularItalic.woff") format("woff");
+}
+@font-face {
+  font-family: "Gilroy";
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/Gilroy-Medium.woff") format("woff");
+}
+@font-face {
+  font-family: "Gilroy";
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/Gilroy-SemiBold.woff") format("woff");
+}
+@font-face {
+  font-family: "Gilroy";
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/Gilroy-Bold.woff") format("woff");
+}
+@font-face {
+  font-family: "Gilroy";
+  font-weight: 800;
+  font-display: swap;
+  src: url("/fonts/Gilroy-ExtraBold.woff") format("woff");
+}
+@font-face {
+  font-family: "Gilroy";
+  font-weight: 900;
+  font-display: swap;
+  src: url("/fonts/Gilroy-Black.woff") format("woff");
+}
+
+/* ---------- Theme: every color/font lives here, once ---------- */
+@theme {
+  --font-sans: "Gilroy", ui-sans-serif, system-ui, sans-serif;
+
+  /* from the design */
+  --color-panel: #edf4ff; /* review panel + open step background */
+  --color-brand: #4e2fd2; /* card border, buttons, badge, active price */
+
+  /* estimated from the screenshots: adjust against Figma */
+  --color-ink: #0b0d10; /* main text */
+  --color-ink-2: #1f1f1f;
+  --color-price: #575757;
+  --color-muted: #627882; /* secondary text, struck prices in review */
+  --color-sale: #d8392b; /* struck price on product cards */
+  --color-good: #0aa288; /* "Congrats! You're saving..." */
+  --color-chip: #0aa288; /* active color chip border */
+  --color-chip-bg: #e8f8f5; /* active color chip background */
+  --color-stepper-required: #f1f1f2; /* locked/required stepper background */
+  --color-stepper-border: #ced6de; /* locked/required stepper border */
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background: #fff;
+}

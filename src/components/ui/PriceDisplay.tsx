@@ -25,7 +25,7 @@ export function PriceDisplay({
           className={cn(
             "line-through",
             isCard
-              ? "text-[16px] font-regular text-sale"
+              ? "text-[12px] md:text-[16px] font-regular text-sale"
               : "text-[14px] font-regular text-[#6F7882]",
           )}
         >
@@ -36,7 +36,7 @@ export function PriceDisplay({
       <span
         className={cn(
           isCard
-            ? "text-[16px] text-price"
+            ? " text-[12px] md:text-[16px] text-price"
             : "text-[14px] font-semibold text-brand",
         )}
       >
